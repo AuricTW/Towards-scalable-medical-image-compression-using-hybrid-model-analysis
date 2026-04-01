@@ -1,0 +1,8 @@
+matplotlib
+nibabel
+numpy
+opencv-python
+PyWavelets
+scikit-image
+scipy
+torch
