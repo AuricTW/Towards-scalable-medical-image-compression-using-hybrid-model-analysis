@@ -4,7 +4,7 @@
 
 這個專案是以下論文的非官方 PyTorch 覆現版本：
 
-> Li et al., "Towards scalable medical image compression using hybrid model analysis", Journal of Big Data, 2025.
+> Li, S., Lu, J., Hu, Y. et al. Towards scalable medical image compression using hybrid model analysis. J Big Data 12, 45 (2025). https://doi.org/10.1186/s40537-025-01073-1
 
 本專案實作了一個可直接執行的 SDWTCNN 流程，包含：
 

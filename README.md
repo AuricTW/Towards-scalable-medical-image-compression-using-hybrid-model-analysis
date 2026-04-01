@@ -4,7 +4,7 @@
 
 Unofficial PyTorch reproduction of the paper:
 
-> Li et al., "Towards scalable medical image compression using hybrid model analysis", Journal of Big Data, 2025.
+> Li, S., Lu, J., Hu, Y. et al. Towards scalable medical image compression using hybrid model analysis. J Big Data 12, 45 (2025). https://doi.org/10.1186/s40537-025-01073-1
 
 This repository implements a practical, end-to-end version of the SDWTCNN framework for medical image compression using:
 
